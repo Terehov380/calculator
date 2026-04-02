@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <div class="head">
+        <div class="calculator">
+            <div class="left_cl">
+                <p class="calculator_head">Оцените рост ваших <br>инвестиций</p>
+                <img src="img/image1.png" alt="" class="head_img">
+            </div>
+            <div class="right_cl">
+                <p class="right_head">Начальная сумма</p>
+                <input type="text" class="input_calc" id = "money" value="50000">
+                <p class="right_head">Длительность, лет</p>
+                <input type="text" class="input_calc" id="year" value="3">
+                <div class="calc_balans">
+                    <p>Результирующий баланс</p>
+                    <p id="result">12000</p>
+                </div>
+            </div>
+        </div>
+        <div class="information">
+            <p class="inf_head">Как работает калькулятор</p>
+            <div class="inf_txt">
+                <img src="img/image2.png" alt="" class="inf_img">
+                <p class="inf_p">Калькулятор рассчитывает сумму через <br> определенный срок, предполагая годовую доходность 12%.</p>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
